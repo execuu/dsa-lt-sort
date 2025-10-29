@@ -72,7 +72,7 @@ class Main:
 
             elif choice == "3":
                 if not self.array:
-                    print("⚠️ The list is empty. Add names before sorting.")
+                    print("The list is empty. Add names before sorting.")
                     continue
 
                 print("\nSorting the list using Shell Sort...")
@@ -94,7 +94,7 @@ class Main:
                 break
 
             else:
-                print("❌ Invalid choice. Please enter 0–3.")
+                print("Invalid choice. Please enter 0–3.")
 
 
 if __name__ == "__main__":
